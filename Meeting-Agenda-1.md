@@ -1,4 +1,4 @@
-**Date/Location:** 05-March-2020 at 04:00 PM in ZOOM
+**Date/Location:** 01-March-2020 at 10:00 PM in ZOOM
 
 **Information Updates/Reminders**
 
