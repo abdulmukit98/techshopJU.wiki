@@ -17,10 +17,11 @@
 * 5. Finding proper documentation tools.
 
 
-Action	     Allocated team member(s)	Deadline        <br>
-Action-1	AM, AJ, GM, HA	        03/03/2021       <br>
-Action-2	AM, AJ , GM, HA	        03/03/2021       <br>
-Action-3	AM, AJ ,GM, HA	        03/03/2021       <br>
-Action-4	   AM, AJ	        05/03/2021       <br>
-Action-5           GM, HA	        05/03/2021        <br>
+| Action   | Allocated team member(s) |	Deadline      | 
+|----------|--------------------------|---------------|
+| Action-1 |	AM, AJ, GM, HA	      |  03/03/2021   |
+| Action-2 |	AM, AJ , GM, HA	      |  03/03/2021   |
+| Action-3 |	AM, AJ ,GM, HA	      |  03/03/2021   |   
+| Action-4 |	   AM, AJ	      |  05/03/2021   |   
+| Action-5 |       GM, HA	      |  05/03/2021   |   
 
