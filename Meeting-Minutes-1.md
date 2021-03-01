@@ -5,10 +5,12 @@
 **End Time:** 11:00 PM
 
 **Decisions**
+
 **=========**
 * Finding Initial objectives.
 
 **Actions**
+
 **=======**
 * 1. Create Trello board ….
 * 2. Create GitHub repo……
