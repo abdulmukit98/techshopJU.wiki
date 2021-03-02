@@ -1,6 +1,6 @@
 
 **Date/Location:** 01-Mar-2021, ZOOM    <br>
-**Attendees: **Abdul Mukit(AM), Abu Jafar (AJ), Gazi Muhim (GM), Hasib Abdullah (HA)   <br>
+**Attendees: ** Abdul Mukit(AM), Abu Jafar (AJ), Gazi Muhim (GM), Hasib Abdullah (HA)   <br>
 **Start Time:** 10:00 PM     <br>
 **End Time:** 11:00 PM       <br>
 
