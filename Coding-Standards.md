@@ -50,12 +50,12 @@ Every member in team need to follow this coding standards for generating bug fre
 
       If ( condition )
       {
-            	Statement1;
+            Statement1;
       }
 
       Else
       {
-	      Statement2;
+	    Statement2;
       }
 
 • For statement should have following form
@@ -100,7 +100,8 @@ Every member in team need to follow this coding standards for generating bug fre
       }
 
 • Block comment will be written as shown below
-      /*
+     
+       /*
 	      This is a block comment
 	      Line 1
 	      Line 2
