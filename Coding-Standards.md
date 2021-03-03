@@ -4,9 +4,10 @@
 Every member in team need to follow this coding standards for generating bug free code.
 
 ### Naming Convention
-•	Variable name must be descriptive.
-> int num1, num2, sum;
-> sum = num1 + num2;
+• Variable name must be descriptive.
+     
+     int num1, num2, sum;
+     sum = num1 + num2;
 
 •	Function parameter also be descriptive.
 public static int sum ( num1, num2 )
