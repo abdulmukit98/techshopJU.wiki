@@ -3,19 +3,19 @@
 
 Every member in team need to follow this coding standards for generating bug free code.
 
-### Naming Convention
+## Naming Convention
 • Variable name must be descriptive.
      
      int num1, num2, sum;
      sum = num1 + num2;
 
-•	Function parameter also be descriptive.
+• Function parameter also be descriptive.
       
       public static int sum ( num1, num2 )
       {
           ……
       }
-•	Class name must be in Pascal Casing
+• Class name must be in Pascal Casing
       
       public class LoginManager
       {
@@ -27,18 +27,20 @@ Every member in team need to follow this coding standards for generating bug fre
             	………..
       }
 
-•	Variable name must be in lowerCamelCasing
+• Variable name must be in lowerCamelCasing
 
       private int bluetoothPair, pairId;
 
-•	Constant name must be all upper case separating with underscore.
-MAX_LENGTH, CONNECTION_TYPE;
+• Constant name must be all upper case separating with underscore.
 
-•	Method name in camel case
-getID( );
-computeSum();
+      MAX_LENGTH, CONNECTION_TYPE;
 
-Layout Conventions
+• Method name in camel case
+      
+      getID( );
+      computeSum();
+
+## Layout Conventions
 •	Basic indentation should be 4 space.
 If( num1 > num2 )
     	….System.out.println(num1 –  num2);
