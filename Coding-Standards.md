@@ -16,18 +16,20 @@ Every member in team need to follow this coding standards for generating bug fre
           ……
       }
 •	Class name must be in Pascal Casing
-public class LoginManager
-{
-	………
-}
+      
+      public class LoginManager
+      {
+            	………
+      }
 
-public class RegistrationForm
-{
-	………..
-}
+      public class RegistrationForm
+      {
+            	………..
+      }
 
 •	Variable name must be in lowerCamelCasing
-private int bluetoothPair, pairId;
+
+      private int bluetoothPair, pairId;
 
 •	Constant name must be all upper case separating with underscore.
 MAX_LENGTH, CONNECTION_TYPE;
