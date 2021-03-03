@@ -41,60 +41,68 @@ Every member in team need to follow this coding standards for generating bug fre
       computeSum();
 
 ## Layout Conventions
-•	Basic indentation should be 4 space.
-If( num1 > num2 )
-    	….System.out.println(num1 –  num2);
+• Basic indentation should be 4 space.
 
-•	If-else statement should have following form
+      If( num1 > num2 )
+          	….System.out.println(num1 –  num2);
 
-If ( condition )
-{
-	Statement1;
-}
-Else
-{
-	Statement2;
-}
-•	For statement should have following form
-for( int i = 0; i<100; i++)
-{
-	System.out.format(“I = %d”,i);
-}
+• If-else statement should have following form
 
-•	Try-Catch statement should be written in following form
-Try {
-	Statement;
-} 
-catch (Exception exception) {
-	statements;
-}
+      If ( condition )
+      {
+            	Statement1;
+      }
 
-•	Switch statement should be written in following form
-Switch (condition)
-{
-	Case 1:
-	 	Statement;
-		Break;
-	Case 2:
-		Statement;
-		Break;
-	Default:
-		Statement ;
-		Break;
-}
+      Else
+      {
+	      Statement2;
+      }
 
-Comments
-•	All comment should be written in English.
-•	Comments should be indented relative to their position on code
-While (true)
-{
-	// Do Something
-	Something();
-}
-•	Block comment will be written as shown below
-/*
-	This is a block comment
-	Line 1
-	Line 2
-	Line 3
-*/
+• For statement should have following form
+
+      for( int i = 0; i<100; i++)
+      {
+	      System.out.format(“I = %d”,i);
+      }
+
+• Try-Catch statement should be written in following form
+
+      Try {
+	      Statement;
+      } 
+      catch (Exception exception) {
+	      statements;
+      }
+
+• Switch statement should be written in following form
+
+      Switch (condition)
+      {
+	      Case 1:
+	 	      Statement;
+		      Break;
+	      Case 2:
+		      Statement;
+		      Break;
+	      Default:
+		      Statement ;
+		      Break;
+      }
+
+## Comments
+• All comment should be written in English.
+• Comments should be indented relative to their position on code
+
+      While (true)
+      {
+	      // Do Something
+	      Something();
+      }
+
+• Block comment will be written as shown below
+      /*
+	      This is a block comment
+	      Line 1
+	      Line 2
+	      Line 3
+      */
