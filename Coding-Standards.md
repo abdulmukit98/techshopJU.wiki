@@ -1,1 +1,94 @@
-s
+## Coding Standards of JAVA
+### Framework: Android 
+
+Every member in team need to follow this coding standards for generating bug free code.
+
+### Naming Convention
+•	Variable name must be descriptive.
+> int num1, num2, sum;
+> sum = num1 + num2;
+
+•	Function parameter also be descriptive.
+public static int sum ( num1, num2 )
+{
+	……
+}
+•	Class name must be in Pascal Casing
+public class LoginManager
+{
+	………
+}
+
+public class RegistrationForm
+{
+	………..
+}
+
+•	Variable name must be in lowerCamelCasing
+private int bluetoothPair, pairId;
+
+•	Constant name must be all upper case separating with underscore.
+MAX_LENGTH, CONNECTION_TYPE;
+
+•	Method name in camel case
+getID( );
+computeSum();
+
+Layout Conventions
+•	Basic indentation should be 4 space.
+If( num1 > num2 )
+    	….System.out.println(num1 –  num2);
+
+•	If-else statement should have following form
+
+If ( condition )
+{
+	Statement1;
+}
+Else
+{
+	Statement2;
+}
+•	For statement should have following form
+for( int i = 0; i<100; i++)
+{
+	System.out.format(“I = %d”,i);
+}
+
+•	Try-Catch statement should be written in following form
+Try {
+	Statement;
+} 
+catch (Exception exception) {
+	statements;
+}
+
+•	Switch statement should be written in following form
+Switch (condition)
+{
+	Case 1:
+	 	Statement;
+		Break;
+	Case 2:
+		Statement;
+		Break;
+	Default:
+		Statement ;
+		Break;
+}
+
+Comments
+•	All comment should be written in English.
+•	Comments should be indented relative to their position on code
+While (true)
+{
+	// Do Something
+	Something();
+}
+•	Block comment will be written as shown below
+/*
+	This is a block comment
+	Line 1
+	Line 2
+	Line 3
+*/
