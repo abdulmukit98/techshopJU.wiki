@@ -10,10 +10,11 @@ Every member in team need to follow this coding standards for generating bug fre
      sum = num1 + num2;
 
 •	Function parameter also be descriptive.
-public static int sum ( num1, num2 )
-{
-	……
-}
+      
+      public static int sum ( num1, num2 )
+      {
+          ……
+      }
 •	Class name must be in Pascal Casing
 public class LoginManager
 {
