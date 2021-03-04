@@ -41,7 +41,7 @@ Every member in team need to follow this coding standards for generating bug fre
       computeSum();
 
 ## Layout Conventions
-• Basic indentation should be 4 space.
+• Basic indentation should be 4 spaces.
 
       If( num1 > num2 )
           System.out.println(num1 –  num2);
