@@ -12,12 +12,12 @@
 **Actions**
 
 **=======**
-* 1. Create Trello board ….
-* 2. Create GitHub repo……
-* 3. Create slack account.
-* 4. Coding Standards identification.
-* 5. Finding proper documentation tools.
-* 6. Document project details in GitHub wiki pages.
+* 1 Create Trello board ….
+* 2 Create GitHub repo……
+* 3 Create slack account.
+* 4 Coding Standards identification.
+* 5 Finding proper documentation tools.
+* 6 Document project details in GitHub wiki pages.
 
 | Action   | Allocated team member(s) |	Deadline      | 
 |----------|--------------------------|---------------|
