@@ -44,7 +44,7 @@ Every member in team need to follow this coding standards for generating bug fre
 • Basic indentation should be 4 space.
 
       If( num1 > num2 )
-          	….System.out.println(num1 –  num2);
+          System.out.println(num1 –  num2);
 
 • If-else statement should have following form
 
