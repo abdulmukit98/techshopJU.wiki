@@ -99,13 +99,19 @@ Every member in team need to follow this coding standards for generating bug fre
 		      Break;
       }
 
-* The sequence of item appear in code is following
+* The sequence of item appear in code is following order
       
       Constant
       Global Variable
       Class
       Interface
       Global Functions
+
+* Method should be declared in following order
+
+      private / protected
+      public
+
 
 ## Comments
 • All comment should be written in English.
