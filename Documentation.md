@@ -59,9 +59,14 @@ Initially create a **basic class** for documentation
           }
       }
 
-* Then Click Generate JavaDoc under Tool menu
+### Then Click Generate JavaDoc under Tool menu
 
 ![generate1](https://github.com/abdulmukit98/swe/blob/main/images/documentation/generate.png)
 ![generate2](https://github.com/abdulmukit98/swe/blob/main/images/documentation/generate2.PNG)
 
-* JavaDoc Documentation is generated in html format
+### JavaDoc Documentation is generated in html format
+![jdock1](https://github.com/abdulmukit98/swe/blob/main/images/documentation/jdock1.PNG)
+![jdock2](https://github.com/abdulmukit98/swe/blob/main/images/documentation/jdock2.PNG)
+![jdock3](https://github.com/abdulmukit98/swe/blob/main/images/documentation/jdock3.PNG)
+![jdock4](https://github.com/abdulmukit98/swe/blob/main/images/documentation/jdock4.PNG)
+![jdock5](https://github.com/abdulmukit98/swe/blob/main/images/documentation/jdock5.PNG)
