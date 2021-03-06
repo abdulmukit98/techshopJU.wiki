@@ -100,6 +100,7 @@ Every member in team need to follow this coding standards for generating bug fre
       }
 
 * The sequence of item appear in code is following
+      
       Constant
       Global Variable
       Class
