@@ -99,6 +99,13 @@ Every member in team need to follow this coding standards for generating bug fre
 		      Break;
       }
 
+* The sequence of item appear in code is following
+      Constant
+      Global Variable
+      Class
+      Interface
+      Global Functions
+
 ## Comments
 • All comment should be written in English.
 • Comments should be indented relative to their position on code
