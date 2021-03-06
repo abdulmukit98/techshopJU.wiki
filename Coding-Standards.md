@@ -27,6 +27,16 @@ Every member in team need to follow this coding standards for generating bug fre
             	………..
       }
 
+* Interface name must be declare also in Pascal casing
+
+      public interface InterfaceDemo
+      {
+          default public void displayName(String name)
+          {
+              System.out.println("Your name is : " + name);
+          }
+      }
+
 • Variable name must be in lowerCamelCasing
 
       private int bluetoothPair, pairId;
