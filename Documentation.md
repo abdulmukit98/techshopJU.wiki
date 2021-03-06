@@ -58,3 +58,5 @@ Initially create a **basic class** for documentation
               this.sum = summation(n1, n2);
           }
       }
+
+* Then Click Generate JavaDoc under Tool menu
