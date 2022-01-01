@@ -23,6 +23,6 @@
 
 **=============**
 
-*       Every member need to is added to GitHub repository as **collaborators**. 
-*       Features for Sprint-1 need to be discussed
+* Every member need to is added to GitHub repository as **collaborators**. 
+* Features for Sprint-1 need to be discussed
 
