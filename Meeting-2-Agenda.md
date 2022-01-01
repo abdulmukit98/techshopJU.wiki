@@ -3,19 +3,21 @@
 **Information Updates/Reminders**
 
 **=============================**
-*	The next 6-8 weeks, we are going to work on a project.
+*	Next 02-Jan-2022 -- 08-Jan-2022  is for Sprint-1
 
 
-*	Everyone should be able to use git, github wiki’s, Trello, Slack.
+*	Everyone should be able to use 
+        
+        Android Studio 
+        github wiki’s
+        Trello
+        Slack
 
 **Decisions Needed**
 
 **================**
 
-*	Decision about the programming language that the team will use in the project.
-
-*	Decision about the frameworks (for implementation purposes) that the team will use in the project.
-
+* No Decision needed
 
 **General Items**
 
