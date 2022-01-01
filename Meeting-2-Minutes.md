@@ -7,14 +7,15 @@
 
 **=========**
 * Finding Initial objectives.
+* Discuss Android Studio 
 
 **Actions**
 
 **=======**
-* 1 Discuss Android Studio 
+
 * 2 Given Task 1 
 * 3 Create slack account.
-* 4 Discussed about features of sprint 1
+* 4 Discussed about 5 features for sprint 1
 
 [Task 1: Basic Android Studio coding] (https://www.youtube.com/watch?v=NSM3DbgJ0tw) <br>
 
