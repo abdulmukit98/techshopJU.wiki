@@ -4,14 +4,16 @@
 Every member in team need to follow this coding standards for generating bug free code.
 
 ## Naming Convention
-• Variable name must be descriptive.
+• Variable name start with (camel case) activity/class short form. 
      
-     int num1, num2, sum;
-     sum = num1 + num2;
+     Ex: main activity, variable name should be
+
+     int mNum1, mnNm2, mSum;
+     mSum = mNum1 + mNum2;
 
 • Function parameter also be descriptive.
       
-      public static int sum ( num1, num2 )
+      public int sum ( num1, num2 )
       {
           ……
       }
