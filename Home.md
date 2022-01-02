@@ -1,15 +1,18 @@
-Welcome to the swe wiki!
-
-In this course we will create a home appliance monitoring system based on Android application. This Application help the user to get access to his home appliance. <br>
-This project have two basic parts. the peripheral part and software part. The peripheral part include different microcontroller (Arduino UNO, MEGA, DUE, NANO, ESP8266 NodeMCU ) which is used to get connected with different appliances and sensors in the house.
-The software part consists of Mobile Application that used to monitor the devices condition. <br>
-
-User needs to login and verify his ownership. The he will be provided the access of his home appliance. The APP will communicate through Bluetooth API with the microcontroller. Arduino will get connected with Bluetooth communication module HC05. <br>
-After user logged into the system, it requests to pair with Arduino HC05.  Then user can communicate with peripherals. User send signal to peripherals.
-Based on the signal, Peripherals decide what to do with the appliance connected with it.
-Different types of peripheral can be used, such as Arduino UNO, DUE, NANO, ESP8266 (NodeMCU).
-These peripheral devices is based on micro-controllers. Such as Arduino UNO is centralized with ATMEGA328P micro-controller.   <br> 
-Micro controller connected with AC appliance such light, fan , power outlet through RELAY module, User also get temperature and Humidity through difference sensors as DHT11/ DHT22.
-
-
+###  Introduction to TechshopJU
+We will create an e-commerce application for android studio project. Where cus-tomer can buy various electronic components like arduino, raspberry-pi, shieldsetc.  They also can order pcb (printed circuit board) layout for their schematic
+###  Features
+* User have to create an account to access this application.
+* Once account is created, user can login next time.
+* After  authentication,  user  will  send  to  product  gallery  where  they  canview and choice products.
+* By clicking one the products, user shift to product detail page.
+* To purchase product, user need to press ’order’ button
+* On the order activity user give detail information about address, contacts,quantity...
+* User can also order PCB
+* Admin governs the back-end of this application.
+###  PCB
+To buy PCB user need to generate pdf file that contain the forward and back-ward layout of the PCB. They can do it by Eagle, Kicad or Proteus software.Then user need to input PCB dimension, number of layers, green-masking op-tion etc.  Then providing Order information user can confirm it.
+###  Order
+To  order  a  product,  user  need  to  provide  details  info.   Then  choose  paymentmethod.  We provide both cash on delivery and Bkash for purchasing the prod-uct.
+### Database
+Firebase is used in this project to store data cloud.  Where it will be accessiblefrom any place
 
