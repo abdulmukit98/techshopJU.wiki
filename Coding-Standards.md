@@ -4,7 +4,7 @@
 Every member in team need to follow this coding standards for generating bug free code.
 
 ## Naming Convention
-• Variable name start with (camel case) **activity/class** short form. 
+• Variable name in activity start with (camel case) **activity** short form. 
      
      Ex: main activity, variable name should be
 
