@@ -13,30 +13,23 @@ Every member in team need to follow this coding standards for generating bug fre
 
 • Function parameter also be descriptive.
       
-      public int sum ( num1, num2 )
-      {
+      public int sum ( num1, num2 ) {
           ……
       }
 • Class name must be in Pascal Casing
       
-      public class LoginManager
-      {
+      public class LoginManager {
             	………
       }
 
-      public class RegistrationForm
-      {
+      public class RegistrationForm {
             	………..
       }
 
-* Interface name must be declare also in Pascal casing
+* Interface name must be declare also in Pascal casing Starting with I
 
-      public interface InterfaceDemo
-      {
-          default public void displayName(String name)
-          {
-              System.out.println("Your name is : " + name);
-          }
+      public interface InterfaceDemo {
+          public void displayName(String name);
       }
 
 • Variable name must be in lowerCamelCasing
@@ -60,38 +53,31 @@ Every member in team need to follow this coding standards for generating bug fre
 
 • If-else statement should have following form
 
-      If ( condition )
-      {
+      If ( condition ) {
             Statement1;
-      }
-
-      Else
-      {
+      } Else IF (condition 2) {
 	    Statement2;
+      } Else {
+          Stmt3;
       }
 
 • For statement should have following form
 
-      for( int i = 0; i<100; i++)
-      {
+      for( int i = 0; i<100; i++) {
 	      System.out.format(“I = %d”,i);
       }
 
 • Try-Catch statement should be written in following form
 
-      Try 
-      {
+      Try  {
 	      Statement;
-      } 
-      catch (Exception exception) 
-      {
+      } catch (Exception exception) {
 	      statements;
       }
 
 • Switch statement should be written in following form
 
-      Switch (condition)
-      {
+      Switch (condition) {
 	      Case 1:
 	 	      Statement;
 		      Break;
@@ -117,12 +103,12 @@ Every member in team need to follow this coding standards for generating bug fre
       public
 
 
+
 ## Comments
 • All comment should be written in English.
 • Comments should be indented relative to their position on code
 
-      While (true)
-      {
+      While (true) {
 	      // Do Something
 	      Something();
       }
