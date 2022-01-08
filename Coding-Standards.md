@@ -36,6 +36,11 @@ Every member in team need to follow this coding standards for generating bug fre
           public void displayName(String name);
       }
 
+* If a method fit in one line, it will be represented as it is 
+   
+      public String getProductId() { return productId; }
+
+
 * Variable name must be in lowerCamelCasing
 
       private int bluetoothPair, pairId;
