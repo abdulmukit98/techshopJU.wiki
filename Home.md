@@ -9,6 +9,9 @@ We will create an e-commerce application for android studio project. Where cus-t
 * On the order activity user give detail information about address, contacts,quantity...
 * User can also order PCB
 * Admin governs the back-end of this application.
+### Admin
+Admin can add, read, update, delete (crud) products, where user can only read product, then make order. 
+
 ###  PCB
 To buy PCB user need to generate pdf file that contain the forward and back-ward layout of the PCB. They can do it by Eagle, Kicad or Proteus software.Then user need to input PCB dimension, number of layers, green-masking op-tion etc.  Then providing Order information user can confirm it.
 ###  Order
