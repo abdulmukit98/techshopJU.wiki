@@ -39,7 +39,9 @@
 ![junit1](https://github.com/abdulmukit98/techshopJU/blob/admin/images/junit1.PNG)
 
 
-@Test method to check test cases
+@Test method to check each test cases
+
+* asserEquals() function is used to map test case with desired output
 
             
             public class TestModelTest {
