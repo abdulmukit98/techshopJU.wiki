@@ -7,11 +7,7 @@
     
 * Create a Test Model where the function will be which need to be tested
            
-                   package edu.cseju.techshopju.model;
-            
-            import android.content.Intent;
-            import android.net.Uri;
-            
+
             public class TestModel {
                 public TestModel() {
                 }
