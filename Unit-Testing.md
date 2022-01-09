@@ -32,3 +32,10 @@
                 }
             
             }
+
+
+* Generate Test class pressing ALT + INSERT
+
+![junit1](https://github.com/abdulmukit98/techshopJU/blob/admin/images/junit1.PNG)
+
+
