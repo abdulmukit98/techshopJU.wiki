@@ -70,6 +70,8 @@ Download and install doxygen from (https://www.doxygen.nl/download.html)
 ![Doxy2](https://github.com/abdulmukit98/techshopJU/blob/main/images/documentation/doxy2.PNG)
 ![Doxy3](https://github.com/abdulmukit98/techshopJU/blob/main/images/documentation/doxy3.PNG)
 ![Doxy4](https://github.com/abdulmukit98/techshopJU/blob/main/images/documentation/doxy4.PNG)
+
+### Html format
 ![Doxy5](https://github.com/abdulmukit98/techshopJU/blob/main/images/documentation/doxy5.PNG)
 
 
