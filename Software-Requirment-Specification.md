@@ -279,6 +279,37 @@ I want to go to product detail page where I can place order.
 
 * System use must not cause any harm to human users.
 
+***
+
+## Appendices Glossary
+### SRS
+A software requirements specification (SRS) is a detailed description of a software system to be developed with its functional and non-functional requirements. The SRS is developed based the agreement between customer and contractors. It may include the use cases of how user is going to interact with software system.
+
+### Software Tester
+Software tester involve in the quality assurance stage of software development and deployment. Bugs in software are found by tester and resolved before it gets deployed to users.
+
+### CRUD
+Create, Read, Update, and Delete (CRUD) are the four basic functions that models should be able to do, at most. The model must be able to Create, Read, Update, and Delete resources. Computer scientists often refer to these functions by the acronym CRUD. 
+
+### PCB
+A printed circuit board, or PC board, or PCB, is a non-conductive material with conductive lines printed or etched. Electronic components are mounted on the board and the traces connect the components together to form a working circuit.
+
+### Schematic
+A schematic diagram is a fundamental two-dimensional circuit representation showing the functionality and connectivity between different electrical components. It is vital for a PCB designer to get familiarized with the schematic symbols that represent the components on a schematic diagram.
+
+### IoT
+The Internet of Things (IoT) describes the network of physical objects—“things”—that are embedded with sensors, software, and other technologies for the purpose of connecting and exchanging data with other devices and systems over the internet.
+
+### TXN
+TXN means the transaction number assigned to every transaction in the ISSUING BANK online system. Every transaction is issued this unique number. Using this number in notes to cross reference a transaction to a credit is highly recommended.
+
+### NodeMCU
+NodeMCU is a low-cost open source IoT platform prototyping board. The name "NodeMCU" combines "node" and "MCU" (micro-controller unit). It initially included firmware which runs on the ESP8266 Wi-Fi.
+
+### Firebase
+Google Firebase is a Google-backed application development software that enables developers to develop iOS, Android and Web apps. The Firebase Realtime Database is a cloud-hosted NoSQL database that enables data to be stored and synced between users in real time.
+
+
 
 
 
