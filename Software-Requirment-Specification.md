@@ -125,6 +125,7 @@ Different kind of use can use this app.
 * admin can view list of products in catalogue
 * admin can update any info of product
 * admin can remove a product from database.
+<br>
    **Failure Criteria**
 * Admin input invalid price for the product.
 * Communication error occurred.
