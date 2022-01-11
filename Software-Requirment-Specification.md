@@ -89,65 +89,47 @@ Different kind of use can use this app.
 ## Functional Requirements}
 ### Create Account
 **As a new user,** <br>
-    **I want to** register an account to the system\\
+    **I want to** register an account to the system
     **so that** I can access the system.
  <br>   
-    **Confirmation / Acceptance**
+**Confirmation / Acceptance**
 * User have to input a his personal Gmail id, user name, contact no to register.
 * Password must be at least 8 character along with letters and numbers and special character.
 * After registration, user will redirect to product catalogue.
     
- **Failure Criteria**
+**Failure Criteria**
 * User provide an invalid email.
 * Password is failed to follow the criteria.
 * User already have existing account on that email, redirect to login page. 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+        
+### Login
+**As a registered user**
+    **I want to** login to the system at first **so that** I can view my dashboard.
+   <br> 
     
-    
-\subsection{Login}
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    \textbf{As a registered user,}\\
-    \textbf{I want to} login to the system at first \\ \textbf{so that} I can view my dashboard.
-    
-    
-    \textbf{Confirmation / Acceptance}   
-    \begin{itemize}
-        \item User have to input his registered mail, password.
-        \item After verification, Dashboard view will be available to the user.
-    \end{itemize}
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-        \item User have slow network connection.
-        \item Internet connection failed
-        \item User give wrong id or password as input.
-    \end{itemize}
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    **Confirmation / Acceptance**   
+* User have to input his registered mail, password.
+* After verification, Dashboard view will be available to the user.
+  **Failure Criteria
+* User have slow network connection.
+* Internet connection failed
+* User give wrong id or password as input.
 
-    
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Admin CRUD}
-    \textbf{As a admin,}\\
-    \textbf{I want to} Add a new product, Read product from database, Update product information, and Delete a product
-    
-    
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-        \item After authentication, admin is redirected to add product page
-        \item Admin input product name, price, product description, and Image of product.
-        \item admin can view list of products in catalogue
-        \item admin can update any info of product
-        \item admin can remove a product from database.
-    \end{itemize}
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-        \item Admin input invalid price for the product.
-        \item Communication error occurred.
-        \item Admin has no internet access
-    \end{itemize}
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+### Admin CRUD
+**As a admin,**
+    **I want to** Add a new product, Read product from database, Update product information, and Delete a product
+    <br>
+    **Confirmation / Acceptance**
+* After authentication, admin is redirected to add product page
+* Admin input product name, price, product description, and Image of product.
+* admin can view list of products in catalogue
+* admin can update any info of product
+* admin can remove a product from database.
+   **Failure Criteria**
+* Admin input invalid price for the product.
+* Communication error occurred.
+* Admin has no internet access
+ 
 
     %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Product Details}
