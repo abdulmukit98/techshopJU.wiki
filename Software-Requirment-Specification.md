@@ -96,7 +96,7 @@ Different kind of use can use this app.
 * User have to input a his personal Gmail id, user name, contact no to register.
 * Password must be at least 8 character along with letters and numbers and special character.
 * After registration, user will redirect to product catalogue.
-    
+    <br>
 **Failure Criteria**
 * User provide an invalid email.
 * Password is failed to follow the criteria.
