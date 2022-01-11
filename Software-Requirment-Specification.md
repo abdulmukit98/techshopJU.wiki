@@ -16,10 +16,10 @@ This system audience may vary in different form. Typical audience are:
 * General User
 
 ## Intended Use
-* Developers: Developers are the team that organize the overall management of the project. As user's requirement the create create the interface of the projects, make it effective and perform future maintenance.
+* **Developers:** Developers are the team that organize the overall management of the project. As user's requirement the create create the interface of the projects, make it effective and perform future maintenance.
     
-* Project Manager: Product manager communicate with business analyst and configure the requirements of the products. 
+* **Project Manager:** Product manager communicate with business analyst and configure the requirements of the products. 
         
-* Tester: In each iteration of software development life cycle, after developer developer a version of the product, tester perform test in the product and check the functionality of the products.
+* **Tester:** In each iteration of software development life cycle, after developer developer a version of the product, tester perform test in the product and check the functionality of the products.
     
-* General User: General user are the end-user of the software. They use the SRS to specify what they need the developer to do. They use the final outcome of the software and get benefited from it.
+* **General User:** General user are the end-user of the software. They use the SRS to specify what they need the developer to do. They use the final outcome of the software and get benefited from it.
