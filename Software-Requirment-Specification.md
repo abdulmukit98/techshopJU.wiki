@@ -104,29 +104,29 @@ Different kind of use can use this app.
         
 ### Login
 **As a registered user**
-    **I want to** login to the system at first **so that** I can view my dashboard.
-   <br> 
-    
-    **Confirmation / Acceptance**   
+**I want to** login to the system at first **so that** I can view my dashboard.
+<br> 
+**Confirmation / Acceptance**   
 * User have to input his registered mail, password.
 * After verification, Dashboard view will be available to the user.
-  **Failure Criteria
+**Failure Criteria**
+<br>
 * User have slow network connection.
 * Internet connection failed
 * User give wrong id or password as input.
 
 ### Admin CRUD
 **As a admin,**
-    **I want to** Add a new product, Read product from database, Update product information, and Delete a product
-    <br>
-    **Confirmation / Acceptance**
+**I want to** Add a new product, Read product from database, Update product information, and Delete a product
+<br>
+**Confirmation / Acceptance**
 * After authentication, admin is redirected to add product page
 * Admin input product name, price, product description, and Image of product.
 * admin can view list of products in catalogue
 * admin can update any info of product
 * admin can remove a product from database.
 <br>
-   **Failure Criteria**
+**Failure Criteria**
 * Admin input invalid price for the product.
 * Communication error occurred.
 * Admin has no internet access
