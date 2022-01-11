@@ -7,7 +7,6 @@
 * Sprint 2 evolution 16-Jan-2022
 * Install Git bash  (https://git-scm.com/downloads)
 * Install DoxyGen   (https://www.doxygen.nl/files/doxygen-1.9.3-setup.exe)
-* Github wiki (https://github.com/abdulmukit98/techshopJU/wiki)
 
 * Git bash tutorial (https://github.com/abdulmukit98/abdulmukit98.github.io)
 
@@ -23,10 +22,7 @@
 
 *	Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
 
-*	Need github wiki pages to document project details.
+* Github wiki (https://github.com/abdulmukit98/techshopJU/wiki)
 
-*	Allocate one/two team members to check coding standards. They should come up with at-least 2 coding standards.
-
-*	Allocate one/two team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code level documentation.
 
 
