@@ -23,3 +23,30 @@ This system audience may vary in different form. Typical audience are:
 * **Tester:** In each iteration of software development life cycle, after developer developer a version of the product, tester perform test in the product and check the functionality of the products.
     
 * **General User:** General user are the end-user of the software. They use the SRS to specify what they need the developer to do. They use the final outcome of the software and get benefited from it.
+
+
+## Product Scope
+Basically this is Mobile application e-commerce system. We build this application in android framework for the availability of most of the users.<br>
+Benefits of this application are:
+* User can order product from online.
+* User can monitor latest information of products.
+* User can search for a product
+* User can order their PCB.
+
+Objective of this application are:
+* Inspire user to develop Internet of Things projects.
+* Simplify user's daily work.
+
+Risk Definition
+* Product is lost in the shipment
+* User provide an incorrect PCB schematic.
+* User authentication interrupt.
+
+
+
+
+
+
+
+
+
