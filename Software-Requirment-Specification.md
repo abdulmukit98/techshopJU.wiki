@@ -126,193 +126,144 @@ Different kind of use can use this app.
 **As a admin,**
 **I want to** Add a new product, Read product from database, Update product information, and Delete a product
 <br>
+
 **Confirmation / Acceptance**
+
 * After authentication, admin is redirected to add product page
 * Admin input product name, price, product description, and Image of product.
 * admin can view list of products in catalogue
 * admin can update any info of product
 * admin can remove a product from database.
+
 <br>
+
 **Failure Criteria**
 * Admin input invalid price for the product.
 * Communication error occurred.
 * Admin has no internet access
  
+### Product Details
+** As a user,**
+I want to go to product detail page where I can place order.
+<br>
+**Confirmation / Acceptance**
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Product Details}
-     \textbf{As a user,} \\
-    \textbf{I want to} go to product detail page where i can place order.
-    
-    
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-        \item After clicking a product in the catalogue user is redirected to this page.
-        \item User can pace order by clicking order button
-    \end{itemize}
-    
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-        \item Connection interrupt.
-        \item Product is not available anymore.
-    \end{itemize}
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    
-    
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Order}
-
-     \textbf{As an user,}\\ 
-    \textbf{I want} to Order a product \\ 
-    \textbf{so that} I can get it in my hand.
-    
-    
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-        \item User need to provide his contact no , address, email, and other information.
-        \item User need to choose payment methods (Cash-on-delevary / bkash)
-    \end{itemize}
-    
-    
-    \textbf{Failure criteria}
-    \begin{itemize}
-        \item User provide wrong address or contact no.
-        \item User provide wrong Txn Id if he choose bKash
-    \end{itemize}
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    
-    
-\subsection{Order PCB}    
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-     \textbf{As a user,}\\ \textbf{I want to} order PCB for my projects.
-    
-    
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-    \item User need to define the layer of the pcb (single / double).
-    \item User need to choos if he want green masking in his PCB.
-    \item User need to define the dimension of the PCB
-    \item User need to upload his PCB schematic in PDF format
-    \end{itemize}
-    
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-    \item Schematic malfunctioning
-    \item PCB is not rectangular sized.
-    \end{itemize}
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+* After clicking a product in the catalogue user is redirected to this page.
+* User can pace order by clicking order button
  
-    
-\subsection{Shopping Cart}    
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-     \textbf{As a user,}\\ \textbf{I want to} keep product in a shopping cart \textbf{so that} I can buy them in a package.
-    
-    
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-    \item In the product detail page, user press add to cart button to store it to cart.
-    \item User can modify product quantity in the cart.
-    \item User can store multiple product simultaneously in the cart.
-    \item User can confirm order or remove an item from cart.
-    \end{itemize}
-    
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-    \item Product not available.
-    \item Cart reach maximum 5 item.
-    \end{itemize}
+**Failure Criteria**
+
+* Connection interrupt.
+* Product is not available anymore.
+
+### Order
+**As an user,** I want} to Order a product  so that I can get it in my hand.
+<br>
+**Confirmation / Acceptance**
+
+* User need to provide his contact no , address, email, and other information.
+* User need to choose payment methods (Cash-on-delevary / bkash)
  
- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%   
+**Failure criteria**
+
+* User provide wrong address or contact no.
+* User provide wrong Txn Id if he choose bKash
  
+### Order PCB
+
+**As a user,** I want to order PCB for my projects
+    
+<br>
+**Confirmation / Acceptance**
+
+* User need to define the layer of the pcb (single / double).
+* User need to choos if he want green masking in his PCB.
+* User need to define the dimension of the PCB
+* User need to upload his PCB schematic in PDF format
  
-\subsection{Search product / Category}    
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-     \textbf{As a user,}\\ \textbf{I want to} search product by name or category \textbf{so that} I can find them easily.
-    
-    
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-    \item In the product catalogue, user need to insert product name, or select which category of product user need.
-    \item a list of product that match this criteria will be visible for browsing.
-    \item User can view product detail by clicking them.
-    \end{itemize}
-    
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-    \item Product not available.
-    \item Wrong keyword inserted.
-    \item Database error.
-    \end{itemize}
- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+**Failure Criteria**
+
+* Schematic malfunctioning
+* PCB is not rectangular sized.
  
-\subsection{Wish list}    
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-     \textbf{As a user,}\\ \textbf{I want to} save the product in the wish list \textbf{so that} I can get them next time.
+### Shopping Cart
+**As a user,** I want to keep product in a shopping cart so that I can buy them in a package.
     
+<br>
+**Confirmation / Acceptance**
+
+* In the product detail page, user press add to cart button to store it to cart.
+* User can modify product quantity in the cart.
+* User can store multiple product simultaneously in the cart.
+* User can confirm order or remove an item from cart.
+ 
+**Failure Criteria**
+
+* Product not available.
+* Cart reach maximum 5 item.
+  
+### Search product / Category
+**As a user,** I want to search product by name or category so that I can find them easily.
     
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-    \item In the product detail page user can click wish-list button and store it for future browsing.
-    \item User can view the product in his wish-list next time.
-    \item User can add product to cart from wish-list.
-    \end{itemize}
+<br>
+**Confirmation / Acceptance**
+
+* In the product catalogue, user need to insert product name, or select which category of product user need.
+* A list of product that match this criteria will be visible for browsing.
+* User can view product detail by clicking them.
+  
+**Failure Criteria**
+
+* Product not available.
+* Wrong keyword inserted.
+* Database error.
+ 
+### Wish list
+**As a user,** I want to save the product in the wish list so that I can get them next time.
+<br>
     
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-    \item Product out of stock.
-    \item Database error.
-    \end{itemize}
- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    
-    
-\subsection{Item availablity remainder}    
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-     \textbf{As a user,}\\ \textbf{I want to} get notified when quantity of a product in my wish-list less than 5 \textbf{so that} I can buy it before it run out of stock.
-    
-    
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-    \item When a product quantity is less than 5, It will notify the customer who save it to their wish list.
-    \item User can by check the notification in the notification-bar.
-    \item User can buy it then.
-    \end{itemize}
-    
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-    \item Any other user buy all the product available at once. It can not send notification then.
-    \item User remove the product from his wish-list.
-    \end{itemize}
- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    
+**Confirmation / Acceptance**
+* In the product detail page user can click wish-list button and store it for future browsing.
+* User can view the product in his wish-list next time.
+* User can add product to cart from wish-list.
+ 
+**Failure Criteria**
+
+* Product out of stock.
+* Database error.
+  
+### Item availablity remainder
+**As a user,** I want to get notified when quantity of a product in my wish-list less than 5 so that I can buy it before it run out of stock.
+   
+<br>    
+**Confirmation / Acceptance**
+
+* When a product quantity is less than 5, It will notify the customer who save it to their wish list.
+* User can by check the notification in the notification-bar.
+* User can buy it then.
+ 
+**Failure Criteria**
+
+* Any other user buy all the product available at once. It can not send notification then.
+* User remove the product from his wish-list.
 
 
-\section{Non Functional Requirements}
+## Non Functional Requirements
 
-\subsection{Performance Requirments}
-\begin{itemize}
-    \item System must not accumulate with large number of users.
-    \item Response to any kind of interaction must take no longer than 5 seconds to appear on the screen.
-\end{itemize}
+### Performance Requirments
 
-\subsection{Security Requirments}
+* System must not accumulate with large number of users.
+* Response to any kind of interaction must take no longer than 5 seconds to appear on the screen.
 
-\begin{itemize}
-    \item System will use secure database
-    \item Normal users can just read or write information but they can not edit or modify existing information.
-    \item Admin have full access to the system
-\end{itemize}
+### Security Requirments
 
-\subsection{Safety Requirements}
-\begin{itemize}
-    \item System use must not cause any harm to human users.
-\end{itemize}
+* System will use secure database
+* Normal users can just read or write information but they can not edit or modify existing information.
+* Admin have full access to the system
 
+### Safety Requirements
+
+* System use must not cause any harm to human users.
 
 
 
