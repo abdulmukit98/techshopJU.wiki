@@ -92,7 +92,7 @@ Different kind of use can use this app.
     **I want to** register an account to the system\\
     **so that** I can access the system.
  <br>   
-    **Confirmation / Acceptance*
+    **Confirmation / Acceptance**
 * User have to input a his personal Gmail id, user name, contact no to register.
 * Password must be at least 8 character along with letters and numbers and special character.
 * After registration, user will redirect to product catalogue.
