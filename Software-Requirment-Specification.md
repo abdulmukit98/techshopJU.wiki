@@ -43,6 +43,8 @@ Risk Definition
 * User authentication interrupt.
 
 
+***
+
 
 ## Overall Description
 We are going to build an e-commerce mobile platform inspired from techshopbd.com. Initially user need to authenticate this application. The Login page appear for users verification. If user dont hava an account, they can create one in the create\_account section.
@@ -86,27 +88,19 @@ Different kind of use can use this app.
 
 ## Functional Requirements}
 ### Create Account
-**As a new user,**  <
-***
->
-    \textbf{I want to} register an account to the system\\
-    \textbf{so that} I can access the system.
+**As a new user,** <br>
+    **I want to** register an account to the system\\
+    **so that** I can access the system.
+ <br>   
+    **Confirmation / Acceptance*
+* User have to input a his personal Gmail id, user name, contact no to register.
+* Password must be at least 8 character along with letters and numbers and special character.
+* After registration, user will redirect to product catalogue.
     
-    \textbf{Confirmation / Acceptance}
-    \begin{itemize}
-        \item User have to input a his personal Gmail id, user name, contact no to register.
-        
-        \item Password must be at least 8 character along with letters and numbers and special character.
-        
-        \item After registration, user will redirect to product catalogue.
-    \end{itemize}
-    
-    \textbf{Failure Criteria}
-    \begin{itemize}
-        \item User provide an invalid email.
-        \item Password is failed to follow the criteria.
-        \item User already have existing account on that email, redirect to login page. 
-    \end{itemize}
+ **Failure Criteria**
+* User provide an invalid email.
+* Password is failed to follow the criteria.
+* User already have existing account on that email, redirect to login page. 
     %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
     
     
