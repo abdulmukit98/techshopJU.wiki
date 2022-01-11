@@ -60,13 +60,29 @@ If Admin is logged in, He will go to CURD section where he can
 Firebase is used to govern the database of this project.
 
 
-## User Classes and Characteristics
+### User Classes and Characteristics
 Different kind of use can use this app.
 
 * Students of Computer Science or Electrical Department for performing his projects.
 * It firm executive.
 * Research Assistant in IoT fields.
 * General use who is interested to make his home smart.
+
+### Operating Environment
+* Operating System: Windows, Linux, Mac
+* Database: Firebase
+* Platform: Android
+
+### Constraints
+* We have to develop the application in Java language.
+* The system must operate clearly in users environment (Android).
+* We have to finish this project within January 2022
+\end{itemize}
+
+### Assumptions
+* User can read and write in English
+* User must have internet access to get data from cloud.
+* User must be familiar in operating android application.
 
 
 
