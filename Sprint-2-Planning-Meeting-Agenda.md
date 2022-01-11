@@ -25,6 +25,7 @@
 
 * Github wiki (https://github.com/abdulmukit98/techshopJU/wiki)
 * doxyGen tutorial (https://github.com/abdulmukit98/techshopJU/wiki/Documentation_doxyGen)
+* Go to trello 
 
 
 
