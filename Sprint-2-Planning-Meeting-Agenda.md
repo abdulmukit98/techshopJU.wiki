@@ -16,6 +16,7 @@
 
 *	Decision about who will take which features for sprint-2
 
+
 **General Items**
 
 **=============**
@@ -23,6 +24,7 @@
 *	Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
 
 * Github wiki (https://github.com/abdulmukit98/techshopJU/wiki)
+* doxyGen tutorial (https://github.com/abdulmukit98/techshopJU/wiki/Documentation_doxyGen)
 
 
 
