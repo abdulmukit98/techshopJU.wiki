@@ -42,7 +42,32 @@ Risk Definition
 * User provide an incorrect PCB schematic.
 * User authentication interrupt.
 
+
+
 ## Overall Description
+We are going to build an e-commerce mobile platform inspired from techshopbd.com. Initially user need to authenticate this application. The Login page appear for users verification. If user dont hava an account, they can create one in the create\_account section.
+<br>
+After successful authentication, user is redirected to product catalogue. It display a list of product along with Image and Price. By clicking in the product item, user will send to Product\_Detail\_Activity where he can place order of the product.
+<br>
+User can also save a product to wish list \& cart for future reference. User can also order PCB for his project int the PCB section
+<br>
+If Admin is logged in, He will go to CURD section where he can
+* add a product
+* view catalogue
+* update product information
+* remove a product from database
+
+Firebase is used to govern the database of this project.
+
+
+## User Classes and Characteristics
+Different kind of use can use this app.
+
+* Students of Computer Science or Electrical Department for performing his projects.
+* It firm executive.
+* Research Assistant in IoT fields.
+* General use who is interested to make his home smart.
+
 
 
 
