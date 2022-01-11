@@ -86,6 +86,7 @@ Different kind of use can use this app.
 * User must have internet access to get data from cloud.
 * User must be familiar in operating android application.
 
+***
 ## Functional Requirements}
 ### Create Account
 **As a new user,** <br>
