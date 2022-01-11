@@ -3,6 +3,7 @@ Download and install doxygen from (https://www.doxygen.nl/download.html)
 
 ### Make source code documentaiton
 
+`
  package com.example.lab02;
 
   /**
@@ -59,3 +60,4 @@ Download and install doxygen from (https://www.doxygen.nl/download.html)
           this.sum = summation(n1, n2);
       }
   }
+`
