@@ -96,8 +96,10 @@ Different kind of use can use this app.
 * User have to input a his personal Gmail id, user name, contact no to register.
 * Password must be at least 8 character along with letters and numbers and special character.
 * After registration, user will redirect to product catalogue.
-    <br>
+  
+  <br>
 **Failure Criteria**
+
 * User provide an invalid email.
 * Password is failed to follow the criteria.
 * User already have existing account on that email, redirect to login page. 
@@ -106,11 +108,16 @@ Different kind of use can use this app.
 **As a registered user**
 **I want to** login to the system at first **so that** I can view my dashboard.
 <br> 
+
 **Confirmation / Acceptance**   
+
 * User have to input his registered mail, password.
 * After verification, Dashboard view will be available to the user.
-**Failure Criteria**
+
 <br>
+
+**Failure Criteria**
+
 * User have slow network connection.
 * Internet connection failed
 * User give wrong id or password as input.
