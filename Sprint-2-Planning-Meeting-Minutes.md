@@ -31,9 +31,9 @@
 
 | Features   | Allocated team member(s) |	Deadline | 
 |----------|--------------------------|---------------|
-| Product Details |	AM, AJ, GM, HA	      |  16/01/2022   |
-| Shopping cart |	AM, AJ , GM, HA	      |  16/01/2022   |
-| Wish list |	AM, AJ ,GM, HA	      |  16/01/2022   |   
-| Order PCB |	   AM, AJ	      |  16/01/2022   |   
-| Search Product |       GM, HA	      |  16/01/2022   |   
-| Action-6 |         AM               |  16/01/2022   |
+| Product Details |	MH        |  16/01/2022   |
+| Shopping cart |	SH	      |  16/01/2022   |
+| Wish list |		GM      |  16/01/2022   |   
+| Order PCB |	   AM	      |  16/01/2022   |   
+| Search Product |       AJ	      |  16/01/2022   |
+
