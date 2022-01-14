@@ -1,4 +1,4 @@
-Date/Location: 13-01-2022, ZOOM
+Date/Location: 13-01-2022, ZOOM <br>
 Attendees: Syed Hasib Abdullah (HA) , Abdul Mukit(AM), Abu Jafar (AJ), Gazi Muhim (GM), Monowar Hossain (MH)
 Start Time: 9.00 PM
 End Time: 10.05 PM
