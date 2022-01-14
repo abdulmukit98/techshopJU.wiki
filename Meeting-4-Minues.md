@@ -10,7 +10,7 @@ Meeting was fruitful. Almost maximum problem related with Installation , use and
 
 
 # Decisions taken:
-================
+
 1. We will try to complete our individulas work in due time. <br>
 2. Will cooperate with Team members continuously. <br>
 3. We will solve Our problems together with our Teammates. <br>
