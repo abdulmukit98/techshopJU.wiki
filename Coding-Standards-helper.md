@@ -1,1 +1,4 @@
-### content coming soon...
+## Ctrl+Alt+L
+In Android Studio press **ctrl + alt + L** for reformat code. 
+* Android studio has its own coding style that activate when we reformat code.
+* But we want our own coding style mentioned in coding standards  ()
