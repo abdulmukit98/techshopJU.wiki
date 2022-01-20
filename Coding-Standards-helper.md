@@ -19,5 +19,5 @@ Import coding style **XML** file we make ready for our custom coding style.
 
 ## Step-2
 * After import, goto each java file in the project (mainActivity.java,  newClass.java ...)
-* press **Ctrl+Alt+L
+* press **Ctrl+Alt+L**
 * The code will auto formatted in our Coding Standards
