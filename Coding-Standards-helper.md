@@ -18,6 +18,6 @@ Import coding style **XML** file we make ready for our custom coding style.
 ![cs4](https://github.com/abdulmukit98/techshopJU/blob/main/images/coding%20standard/cs4.PNG)
 
 ## Step-2
-* After import, goto each java file (mainActivity.java,  newClass.java ...)
+* After import, goto each java file in the project (mainActivity.java,  newClass.java ...)
 * press **Ctrl+Alt+L
 * The code will auto formatted in our Coding Standards
