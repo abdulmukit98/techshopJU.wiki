@@ -6,3 +6,5 @@ In Android Studio press **ctrl + alt + L** for reformat code.
 
 ### Step-1 
 Import coding style **XML** file we make ready for our custom coding style.
+* Download [JavaStyle.xml](https://github.com/abdulmukit98/techshopJU/blob/main/JavaStyle.xml)
+* 
