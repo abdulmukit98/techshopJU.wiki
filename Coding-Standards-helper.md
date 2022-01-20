@@ -3,3 +3,6 @@ In Android Studio press **ctrl + alt + L** for reformat code.
 * Android studio has its own coding style that activate when we reformat code.
 * But we want our own coding style mentioned in coding standards  (https://github.com/abdulmukit98/techshopJU/wiki/Coding-Standards)
 * To do so we need to customize our own coding style.
+
+### Step-1 
+Import coding style **XML** file we make ready for our custom coding style.
