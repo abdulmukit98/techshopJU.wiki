@@ -14,28 +14,28 @@ Every member in team need to follow this coding standards for generating bug fre
 
 * Function parameter also be descriptive.
       
-      public int sum ( num1, num2 ) {
+      public int sum ( num1, num2 )
+      {
           ……
       }
 * Class name must be in Pascal Casing
       
-      public class LoginManager {
-            	………
+      public class LoginManager 
+      {
+             	………
       }
 
-      public class RegistrationForm {
+      public class RegistrationForm 
+      {
             	………..
       }
 
 * Interface name must be declare also in Pascal casing Starting with I
 
-      public interface InterfaceDemo {
+      public interface InterfaceDemo 
+      {
           public void displayName(String name);
       }
-
-* If a method fit in one line, it will be represented as it is 
-   
-      public String getProductId() { return productId; }
 
 
 * Variable name must be in lowerCamelCasing
@@ -59,40 +59,50 @@ Every member in team need to follow this coding standards for generating bug fre
 
 * If-else statement should have following form
 
-      If ( condition ) {
+      If ( condition ) 
+      {
             Statement1;
-      } Else IF (condition 2) {
+      } 
+      Else IF (condition 2) 
+      {
 	    Statement2;
-      } Else {
+      } 
+      Else 
+      {
           Stmt3;
       }
 
 * For statement should have following form
 
-      for( int i = 0; i<100; i++) {
+      for( int i = 0; i<100; i++) 
+      {
 	      System.out.format(“I = %d”,i);
       }
 
 * Try-Catch statement should be written in following form
 
-      Try  {
+      Try  
+      {
 	      Statement;
-      } catch (Exception exception) {
+      } 
+      catch (Exception exception) 
+      {
 	      statements;
       }
 
 * Switch statement should be written in following form
 
-      Switch (condition) {
-	      Case 1:
-	 	      Statement;
-		      Break;
-	      Case 2:
-		      Statement;
-		      Break;
-	      Default:
-		      Statement ;
-		      Break;
+      Switch (condition) 
+      {
+	    Case 1:
+	 	 Statement;
+		 Break;
+	    Case 2:
+		 Statement;
+		 Break;
+	    Default:
+	        Statement ;
+		Break;
       }
 
 * The sequence of item appear in code is following order
@@ -114,16 +124,17 @@ Every member in team need to follow this coding standards for generating bug fre
 * All comment should be written in English.
 * Comments should be indented relative to their position on code
 
-      While (true) {
-	      // Do Something
-	      Something();
+      While (true) 
+      {
+          // Do Something
+          Something();
       }
 
 * Block comment will be written as shown below
      
        /*
-	      This is a block comment
-	      Line 1
-	      Line 2
-	      Line 3
-      */
+	*  This is a block comment
+	*  Line 1
+	*  Line 2
+	*  Line 3
+        */
