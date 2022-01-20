@@ -15,6 +15,8 @@ Import coding style **XML** file we make ready for our custom coding style.
 ![cs3](https://github.com/abdulmukit98/techshopJU/blob/main/images/coding%20standard/cs3.PNG)
 
 * Then select New Style then apply and ok.
+![cs4](https://github.com/abdulmukit98/techshopJU/blob/main/images/coding%20standard/cs4.PNG)
+
 ## Step-2
 * After import, goto each java file (mainActivity.java,  newClass.java ...)
 * press **Ctrl+Alt+L
