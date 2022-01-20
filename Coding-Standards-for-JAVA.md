@@ -121,18 +121,19 @@ Every member in team need to follow this coding standards for generating bug fre
 ### Comments
 * All comment should be written in English.
 * Comments should be indented relative to their position on code
-
+```
       While (true) 
       {
           // Do Something
           Something();
       }
-
+```
 * Block comment will be written as shown below
-     
+```     
        /*
 	*  This is a block comment
 	*  Line 1
 	*  Line 2
 	*  Line 3
         */
+```
