@@ -1,5 +1,4 @@
-## Coding Standards for JAVA file
-### Framework: Android 
+## Coding Standards for JAVA file ( Framework: Android ) 
 
 
 Every member in team need to follow this coding standards for generating bug free code.
