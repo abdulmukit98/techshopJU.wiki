@@ -1,9 +1,7 @@
-## Coding Standards for JAVA file ( Framework: Android ) 
-
 
 Every member in team need to follow this coding standards for generating bug free code.
 
-# Naming Convention
+### Naming Convention
 
 * Variable name in activity start with (camel case) **activity** short form. 
      
@@ -51,7 +49,7 @@ Every member in team need to follow this coding standards for generating bug fre
       getID( );
       computeSum();
 
-## Layout Conventions
+### Layout Conventions
 * Basic indentation should be 4 spaces.
 
       If( num1 > num2 )
@@ -120,7 +118,7 @@ Every member in team need to follow this coding standards for generating bug fre
 
 
 
-# Comments
+### Comments
 * All comment should be written in English.
 * Comments should be indented relative to their position on code
 
