@@ -10,4 +10,6 @@ Import coding style **XML** file we make ready for our custom coding style.
 * In Android Studio goto **File --> Settings --> Editor --> Code Style**
 * In coding scheme action, import scheme JavaStyle.xml
 
+![cs1](https://github.com/abdulmukit98/techshopJU/blob/main/images/coding%20standard/cs1.PNG)
 ![cs2](https://github.com/abdulmukit98/techshopJU/blob/main/images/coding%20standard/cs2.PNG)
+![cs3](https://github.com/abdulmukit98/techshopJU/blob/main/images/coding%20standard/cs3.PNG)
