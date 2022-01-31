@@ -32,12 +32,22 @@ androidTestImplementation 'androidx.test:core:1.4.0'
 
 ```
 
-### Test function checking string
+### Test case for checking string
 ```
     @Test
     public void is_orderPCB_textView_matches_givenString()
     {
         ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class);
         onView(withId(R.id.tvTitle)).check(matches(withText("Order PCB")));
+    }
+```
+
+### Test case for checking inputType
+```
+@Test
+    public void test_isEditText_width_inputType_number()
+    {
+        ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class);
+        onView(withId(R.id.edtHeight)).check(matches(withInputType(TYPE_CLASS_NUMBER)));
     }
 ```
