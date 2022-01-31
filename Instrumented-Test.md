@@ -10,5 +10,12 @@ Instrumented test allow test case to control the life cycle and user interaction
 ```
 
 ### create test method 
+<br><br>
 in AndroidTest package
+<br>
+![create](https://github.com/abdulmukit98/techshopJU/blob/main/images/testing/UI%201.PNG)
+
+
+
+
 
