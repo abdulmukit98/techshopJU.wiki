@@ -31,3 +31,13 @@ androidTestImplementation 'androidx.test:core:1.4.0'
     }
 
 ```
+
+### Test function checking string
+```
+    @Test
+    public void is_orderPCB_textView_matches_givenString()
+    {
+        ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class);
+        onView(withId(R.id.tvTitle)).check(matches(withText("Order PCB")));
+    }
+```
