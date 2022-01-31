@@ -23,7 +23,7 @@ in AndroidTest package
     public ActivityTestRule<MainActivity> rule = new ActivityTestRule<>(MainActivity.class);
 ```
 
-* Create test case to pass instrumented testing
+* Create test case to pass our Activity's method for instrumented testing
 
 ```
 /**
