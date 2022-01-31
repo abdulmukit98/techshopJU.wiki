@@ -6,6 +6,7 @@
 * Documentation
    * [JavaDoc](https://github.com/abdulmukit98/techshopJU/wiki/Documentation-JavaDoc)
    * [DoxyGen](https://github.com/abdulmukit98/techshopJU/wiki/Documentation-doxyGen)
+* [UI Design](https://github.com/abdulmukit98/techshopJU/wiki/UI-Design)
 * Meeting
    * [Meeting 1 Agenda](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-1-Agenda)
    * [Meeting 1 Minutes](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-1-Minutes)
