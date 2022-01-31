@@ -69,4 +69,15 @@ in AndroidTest package
     }
 ```
 
+### test case for checking package name
+```
+    @Test
+    public void onContextPackage() throws Exception
+    {
+        MainActivity mainActivity = rule.getActivity();
+        Context context = rule.getActivity().getApplicationContext();
+        assertEquals("edu.cseju.orderpcb", context.getPackageName());
+    }
+```
+
 
