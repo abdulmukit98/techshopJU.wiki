@@ -23,4 +23,49 @@ in AndroidTest package
     public ActivityTestRule<MainActivity> rule = new ActivityTestRule<>(MainActivity.class);
 ```
 
+* Create test case to pass instrumented testing
+``
+/**
+     * Activity testing
+     * OnCreate method testing
+     *
+     * An object of MainActivity is created to perform testing
+     * assertThat help to match our view with given one.
+     * assertEquals only check for return type, wher assertThat work API level
+     */
+    @Test
+    public void onCreateInstrumented() throws Exception
+    {
+        MainActivity mainActivity = rule.getActivity();
+        RadioGroup rgLayer = mainActivity.findViewById(R.id.rgroupLayer);
+        assertThat(rgLayer, notNullValue());
+        assertThat(rgLayer, instanceOf(RadioGroup.class));
+
+        RadioGroup rgMasking = mainActivity.findViewById(R.id.rgroupMasking);
+        assertThat(rgMasking, notNullValue());
+        assertThat(rgLayer, instanceOf(RadioGroup.class));
+
+        Button btnAdd = mainActivity.findViewById(R.id.btnAdd);
+        assertThat(btnAdd, instanceOf(Button.class));
+        Button btnSub = mainActivity.findViewById(R.id.btnSub);
+        assertThat(btnSub, instanceOf(Button.class));
+        Button btnUpload = mainActivity.findViewById(R.id.btnUpload);
+        assertThat(btnUpload, instanceOf(Button.class));
+        Button btnCart = mainActivity.findViewById(R.id.btnCart);
+        assertThat(btnCart, instanceOf(Button.class));
+
+        EditText edtWidth = mainActivity.findViewById(R.id.edtWidth);
+        assertThat(edtWidth, instanceOf(EditText.class));
+        EditText edtHeight = mainActivity.findViewById(R.id.edtHeight);
+        assertThat(edtHeight, instanceOf(EditText.class));
+
+        DatabaseReference databaseReference = mainActivity.databaseReference;
+        assertThat(databaseReference, notNullValue());
+        assertThat(databaseReference, instanceOf(DatabaseReference.class));
+        StorageReference storageReference = mainActivity.storageReference;
+        assertThat(storageReference, notNullValue());
+        assertThat(storageReference, instanceOf(StorageReference.class));
+    }
+```
+
 
