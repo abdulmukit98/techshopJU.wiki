@@ -17,7 +17,7 @@ in AndroidTest package
 
 
 ### Steps
-* Create rule to access our Activity which is now testing
+* Create **ActivityTestRule** to access our Activity which is now testing
 ```
     @Rule
     public ActivityTestRule<MainActivity> rule = new ActivityTestRule<>(MainActivity.class);
