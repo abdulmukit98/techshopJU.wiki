@@ -25,5 +25,5 @@
 
 * Testing
    * [Unit Testing](https://github.com/abdulmukit98/techshopJU/wiki/Unit-Testing)
-   * [UI Testing espresso](https://github.com/abdulmukit98/techshopJU/wiki/Instrumented-Test)
+   * [UI Testing espresso](https://github.com/abdulmukit98/techshopJU/wiki/UI-Test-Espresso)
    
