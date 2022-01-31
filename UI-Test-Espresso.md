@@ -17,9 +17,17 @@ androidTestImplementation 'androidx.test:core:1.4.0'
 * onView() is used to check if a view is shown when the **activity** launch
 ```
     @Test
-    public void test_isActivityInView()
+    public void test_MainActivity_isViewed()
     {
         ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class);
         onView(withId(R.id.mainLayout)).check(matches(isDisplayed()));
     }
+
+    @Test
+    public void dimension_height_is_shown()
+    {
+        ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class);
+        onView(withId(R.id.edtHeight)).check(matches(isDisplayed()));
+    }
+
 ```
