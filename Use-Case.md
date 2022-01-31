@@ -1,4 +1,3 @@
-## Functional Requirements}
 ### Create Account
 **As a new user,** <br>
     **I want to** register an account to the system
