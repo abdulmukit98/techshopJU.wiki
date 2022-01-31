@@ -10,3 +10,16 @@ androidTestImplementation 'androidx.test:core:1.4.0'
 ### create out test class
 * in mainActivity generate test class using JUnit4 and in Android Test package
 ![a](https://github.com/abdulmukit98/techshopJU/blob/main/images/testing/UI%201.PNG)
+
+
+### Test function
+* ActivityScenario is used for launch the activity that is going tobe tested
+* onView() is used to check if a view is shown when the **activity** launch
+```
+    @Test
+    public void test_isActivityInView()
+    {
+        ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class);
+        onView(withId(R.id.mainLayout)).check(matches(isDisplayed()));
+    }
+```
