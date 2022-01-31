@@ -24,7 +24,8 @@ in AndroidTest package
 ```
 
 * Create test case to pass instrumented testing
-``
+
+```
 /**
      * Activity testing
      * OnCreate method testing
