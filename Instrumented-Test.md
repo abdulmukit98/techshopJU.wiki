@@ -9,13 +9,18 @@ Instrumented test allow test case to control the life cycle and user interaction
     androidTestImplementation 'androidx.test:rules:1.4.0'
 ```
 
-### create test method 
+### create test class
 <br><br>
 in AndroidTest package
 <br>
 ![create](https://github.com/abdulmukit98/techshopJU/blob/main/images/testing/UI%201.PNG)
 
 
-
+### Steps
+* Create rule to access our Activity which is now testing
+```
+    @Rule
+    public ActivityTestRule<MainActivity> rule = new ActivityTestRule<>(MainActivity.class);
+```
 
 
