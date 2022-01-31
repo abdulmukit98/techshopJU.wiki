@@ -256,8 +256,6 @@ I want to go to product detail page where I can place order.
  
 **Failure Criteria**
 
-***
-
 * Any other user buy all the product available at once. It can not send notification then.
 * User remove the product from his wish-list.
 
