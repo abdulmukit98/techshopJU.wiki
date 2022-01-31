@@ -1,2 +1,3 @@
-[Home]()
-[Coding Standard]()
+Home
+Coding Standards for JAVA
+
