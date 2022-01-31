@@ -9,3 +9,5 @@ Instrumented test allow test case to control the life cycle and user interaction
     androidTestImplementation 'androidx.test:rules:1.4.0'
 ```
 
+### create test method in AndroidTest package
+
