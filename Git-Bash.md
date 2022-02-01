@@ -17,12 +17,14 @@ git clone --branch orderPCB https://github.com/abdulmukit98/techshopJU.git
 ```
 
 ### Check status
+check what change is made
 ```
 git status
 git diff
 ```
 
 ### Git push
+push from local repository to remote repository
 ```
 git add --all
 git commit -m "what is done"
@@ -30,3 +32,9 @@ git commit -m "what is done"
 git push -u origin "branch name"
 ** git push -u origin main
 ** git push -u origin orderPCB
+
+### Git pull
+fetch from remote repository
+```
+git pull
+```
