@@ -60,3 +60,7 @@ git checkout main
 git merge "branch name"
 ```
 * then push main branch to remote repo
+```
+git push
+no need -u since its already on server
+```
