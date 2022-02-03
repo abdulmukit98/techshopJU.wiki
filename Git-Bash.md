@@ -53,7 +53,8 @@ git pull
 ```
 git checkout main
 ```
-then marge "sample branch" with main branch
+* then marge "sample branch" with main branch
 ```
 git merge "branch name"
 ```
+* then push main branch to remote repo
