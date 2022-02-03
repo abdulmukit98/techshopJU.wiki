@@ -16,6 +16,13 @@ git clone https://github.com/abdulmukit98/abdulmukit98.github.io.git
 git clone --branch orderPCB https://github.com/abdulmukit98/techshopJU.git
 ```
 
+* create branch
+```
+git checkout -b "new branch name"
+
+to go to a branch
+   git checkout "branch name"
+```
 ### Check status
 check what change is made
 ```
@@ -39,3 +46,4 @@ fetch from remote repository
 ```
 git pull
 ```
+
