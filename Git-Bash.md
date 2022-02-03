@@ -47,3 +47,13 @@ fetch from remote repository
 git pull
 ```
 
+
+### merge
+* To merge a branch, go to that branch
+```
+git checkout main
+```
+then marge "sample branch" with main branch
+```
+git merge "branch name"
+```
