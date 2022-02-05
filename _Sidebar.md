@@ -8,7 +8,7 @@
    * [DoxyGen](https://github.com/abdulmukit98/techshopJU/wiki/Documentation-doxyGen)
 * [UI Design](https://github.com/abdulmukit98/techshopJU/wiki/UI-Design)
 * Meetings
-   * [Meeting 1 Agenda](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-1-Agenda)
+   * [Sprint-1 Planning Meeting Agenda](https://github.com/abdulmukit98/techshopJU/wiki/Sprint-1-Planning-Meeting-Agenda)
    * [Meeting 1 Minutes](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-1-Minutes)
 
    * [Meeting 2 Agenda](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-2-Agenda)
