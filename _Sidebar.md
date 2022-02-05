@@ -9,7 +9,7 @@
 * [UI Design](https://github.com/abdulmukit98/techshopJU/wiki/UI-Design)
 * Meetings
    * [Sprint-1 Planning Meeting Agenda](https://github.com/abdulmukit98/techshopJU/wiki/Sprint-1-Planning-Meeting-Agenda)
-   * [Meeting 1 Minutes](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-1-Minutes)
+   * [Sprint-1 Planning Meeting Minutes](https://github.com/abdulmukit98/techshopJU/wiki/Sprint-1-Planning-Meeting-Minutes)
 
    * [Meeting 2 Agenda](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-2-Agenda)
    * [Meeting 2 Minutes](https://github.com/abdulmukit98/techshopJU/wiki/Meeting-2-Minutes)
